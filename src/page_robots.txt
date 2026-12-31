@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://zippygamez.com/sitemap.xml
